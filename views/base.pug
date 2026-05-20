@@ -1,0 +1,21 @@
+//- yeh maina pug template google pe search krke  inheritance template se code copy paste kiya hai .. udr inhone iska name layout.pug kiya tha but humne base .pug kiya hai .. kch b name kr skte hai .. as per our choice 
+//- yeh just ik template hai .. jismein jo b fill hona hai voh home.pug mein hoga 
+doctype html 
+html
+  head
+    title Star Dance Academy
+    block scripts
+    block style
+  body
+    nav#navbar 
+        ul 
+            div#logo 
+                img(src='/static/dance logo.jpg')
+                | SDA
+            li #[a(href='/') Home]  
+            li #[a(href='/') About] 
+            li #[a(href='/') Services] 
+            li #[a(href='/') Class info] 
+            li #[a(href='/contact') Contact Us]  
+    block content
+    footer#footer Copyright © 2019 StarDanceAcademy.com | All rights reserved

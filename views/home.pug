@@ -1,0 +1,48 @@
+//- ismein hum jo b humne base.pug mein script style content  wagera diya hai voh hum idr likhange  .. aur idr b humne ussi same webpage se copy paste kiya hai .. but iss br iss code ka name tha page-a.pug... aur yeh sara block ke andr wala maina index.pug se copy paste kiya hai 
+extends base.pug 
+
+block scripts
+   script(src='/static/script.js')
+
+block style
+   style 
+      include ../static/style.css  
+
+
+block content
+    section#introSection  
+        div Welcome to The Star Dance Academy 
+        div.small Eat Sleep Dance Repeat
+    section#MissionSection 
+        h2 Our Mission
+        .card 
+          h3 Dance Perfection
+          .card-box 
+               div.card-img
+                   img(src='/static/dance 1.jpg')
+
+               .card-content 
+                  p This is the best dance academy of the universe
+        .card 
+          h3 Dance the way you like
+          .card-box 
+               div.card-img
+                   img(src='/static/dance2.jpg')
+
+               .card-content 
+                  p This is the best dance academy of the universe
+        .card 
+          h3 Expert Teaching 
+          .card-box 
+               div.card-img
+                   img(src='/static/dance 3.jpg')
+
+               .card-content 
+                  p This is the best dance academy of the universe
+    section#sponsorsSection 
+        h2 Our Sponsors 
+        #sponsors 
+          img(src='/static/logo 1.jpg',alt='Sponsor Image', class='spImage')
+          img(src='/static/logo2.jpg',alt='Sponsor Image', class='spImage')
+          img(src='/static/logo3.jpg',alt='Sponsor Image', class='spImage')
+          img(src='/static/logo 4.jpg',alt='Sponsor Image', class='spImage')

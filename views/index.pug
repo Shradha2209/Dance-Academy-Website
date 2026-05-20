@@ -1,0 +1,60 @@
+doctype html 
+html
+  head
+     title  Star Dance Academy
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playwrite+NG+Modern:wght@100..400&display=swap" rel="stylesheet"> 
+    style 
+      include ../static/style.css   
+  body
+    nav#navbar 
+        ul 
+            div#logo 
+                img(src='/static/dance logo.jpg')
+                | SDA
+            li #[a(href='/') Home]  
+            li #[a(href='/') About] 
+            li #[a(href='/') Services] 
+            li #[a(href='/') Class info] 
+            li #[a(href='/') Contact Us]  
+
+    section#introSection  
+        div Welcome to The Star Dance Academy 
+        div.small Eat Sleep Dance Repeat
+    section#MissionSection 
+        h2 Our Mission
+        .card 
+          h3 Dance Perfection
+          .card-box 
+               div.card-img
+                   img(src='/static/dance 1.jpg')
+
+               .card-content 
+                  p This is the best dance academy of the universe
+        .card 
+          h3 Dance the way you like
+          .card-box 
+               div.card-img
+                   img(src='/static/dance2.jpg')
+
+               .card-content 
+                  p This is the best dance academy of the universe
+        .card 
+          h3 Expert Teaching 
+          .card-box 
+               div.card-img
+                   img(src='/static/dance 3.jpg')
+
+               .card-content 
+                  p This is the best dance academy of the universe
+    section#sponsorsSection 
+        h2 Our Sponsors 
+        #sponsors 
+          img(src='/static/logo 1.jpg',alt='Sponsor Image', class='spImage')
+          img(src='/static/logo2.jpg',alt='Sponsor Image', class='spImage')
+          img(src='/static/logo3.jpg',alt='Sponsor Image', class='spImage')
+          img(src='/static/logo 4.jpg',alt='Sponsor Image', class='spImage')
+    footer#footer Copyright © 2019 StarDanceAcademy.com | All rights reserved
+    script 
+      include ../static/script.js
